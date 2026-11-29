@@ -6,13 +6,9 @@
 
 ## Architecture
 
-```mermaid
-flowchart LR
-  A["Client application"] --> B["Cloudflare Worker: src/worker-r2.js"]
-  B --> C["D1 sessions and demo workflows"]
-  B --> D["R2 tour media"]
-  B --> E["Configured AI and integration services"]
-```
+![LoveTravel- system overview](https://raw.githubusercontent.com/mirozdanie6v/viiversion/main/docs/assets/architecture/LoveTravel-.svg)
+
+[Editable Mermaid source](https://github.com/mirozdanie6v/viiversion/blob/main/docs/assets/architecture/LoveTravel-.mmd)
 
 The deployment also declares Durable Object bindings; inspect `wrangler.jsonc` for the complete runtime configuration. Source packaging and inherited UI provenance are documented in `SOURCE_PROVENANCE.md` and `build.mjs`.
 
