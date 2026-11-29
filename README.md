@@ -6,7 +6,7 @@
 
 ## Architecture
 
-![LoveTravel- system overview](https://raw.githubusercontent.com/mirozdanie6v/viiversion/main/docs/assets/architecture/LoveTravel-.svg)
+![LoveTravel- system overview](https://raw.githubusercontent.com/mirozdanie6v/viiversion/main/docs/assets/architecture/LoveTravel-.svg?v=20261130.1)
 
 [Editable Mermaid source](https://github.com/mirozdanie6v/viiversion/blob/main/docs/assets/architecture/LoveTravel-.mmd)
 
