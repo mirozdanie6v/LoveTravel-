@@ -6,7 +6,7 @@
 
 ## Architecture
 
-<img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/main/docs/assets/architecture/LoveTravel-.png" width="552" alt="LoveTravel- system overview">
+<img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/main/docs/assets/architecture/LoveTravel-.png?v=20261130.2" width="552" alt="LoveTravel- system overview">
 
 [Editable Mermaid source](https://github.com/mirozdanie6v/viiversion/blob/main/docs/assets/architecture/LoveTravel-.mmd)
 
