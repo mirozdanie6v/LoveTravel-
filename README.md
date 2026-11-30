@@ -37,3 +37,9 @@ The build validates tour-media inputs and reconstructs packaged sources. Browser
 [CI workflow](https://github.com/mirozdanie6v/LoveTravel-/actions/workflows/ci.yml) · [Workflow history](https://github.com/mirozdanie6v/LoveTravel-/actions)
 
 Public visibility does not grant a reuse license. Confirm source, brand and media permissions with the rights holder.
+
+
+<!-- viiversion-case-library -->
+## Portfolio case
+
+[Product purpose, user journey and engineering evidence](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/lovetravel.md) · [All VIIVERSION cases](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/README.md)
